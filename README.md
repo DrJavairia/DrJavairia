@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**DrJavairia/DrJavairia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<### Hi, I'm Dr. Javairia, MD 👋
 
-Here are some ideas to get you started:
+**ECFMG-Certified Physician-Researcher** specializing in **Vascular Neurology, Cognitive Aging/Dementia, and Quantitative Clinical Epidemiology**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔬 **Research Focus:** Acute ischemic stroke outcomes, post-stroke cognitive decline, neurodegenerative epidemiology, and reproducible evidence synthesis.
+- 📊 **Quantitative & R Toolkit:** Survey-weighted modeling (`survey`, `gtsummary`), random-effects & network meta-analysis (`metafor`, `meta`), Trial Sequential Analysis (TSA), and data visualization (`ggplot2`, `tidyverse`).
+- 📚 **Academic Output:** 14 peer-reviewed publications and conference abstracts across *Neurology*, *Stroke*, and *Cerebrovascular Diseases*.
+- 🎯 **Next Chapter:** Seeking a **Postdoctoral Research Fellowship (Early 2027)** ahead of a **Neurology Physician-Scientist Residency Track**.
+
+---
+
+### Featured Repository
+- **[NHANES Vascular Health & Cognition (2011–2014)](https://github.com/DrJavairia/NHANES-vascular-cognition)** — Reproducible R survey-weighted regression pipeline
+
+---
+
+### Connect & Profiles
+- **LinkedIn:** [drjavairiamd](https://www.linkedin.com/in/drjavairiamd)
+- **ResearchGate:** [Fnu Javairia](https://www.researchgate.net/profile/Fnu-Javairia)
+- **Upwork:** [Dr. Javairia](https://www.upwork.com/freelancers/~0197d03b4309349207?mp_source=share)
+
