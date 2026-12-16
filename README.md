@@ -1,5 +1,5 @@
 
-<### Hi, I'm Dr. Javairia, MD 👋
+ Hi, I'm Dr. Javairia, MD 👋
 
 **ECFMG-Certified Physician-Researcher** specializing in **Vascular Neurology, Cognitive Aging/Dementia, and Quantitative Clinical Epidemiology**.
 
